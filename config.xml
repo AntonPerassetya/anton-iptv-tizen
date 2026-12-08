@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://antonperassetya.local/tizen-iptv"
+        version="1.0.0" viewmodes="maximized">
+  <tizen:application id="A1B2C3D4E5.AntonIPTV" package="A1B2C3D4E5" required_version="5.0"/>
+  <content src="index.html"/>
+  <name>Anton IPTV</name>
+  <icon src="icon.png"/>
+  <tizen:profile name="tv"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://developer.samsung.com/privilege/avplay"/>
+  <access origin="*" subdomains="true"/>
+</widget>
